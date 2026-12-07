@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Three fluid tapered ivory acoustic waves inside 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#FFF4F1EA"
+        android:pathData="M28,44 C33,31 45,28 56,33 C65,37 73,37 81,31 C76,41 66,46 54,43 C44,40 35,40 28,44 Z" />
+    <path
+        android:fillColor="#FFF4F1EA"
+        android:pathData="M25,60 C31,47 44,44 56,49 C66,53 75,51 83,42 C78,55 67,61 54,58 C43,55 33,56 25,60 Z" />
+    <path
+        android:fillColor="#FFF4F1EA"
+        android:pathData="M28,74 C34,62 46,60 56,65 C65,70 73,68 80,61 C75,73 66,79 54,75 C44,71 35,70 28,74 Z" />
+</vector>

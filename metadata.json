@@ -1,0 +1,6 @@
+{
+  "name": "ZYVÉN",
+  "description": "Liquid-glass editorial music player with offline caching, asynchronous processing, Media3 DSP engine, and tactile hardware precision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

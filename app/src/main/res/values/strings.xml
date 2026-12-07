@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ZYVÉN</string>
+    <string name="brand_wordmark">ZYVÉN</string>
+    <string name="brand_subtitle">ZYVÉN Music</string>
+    <string name="cd_profile_avatar">Open profile, theme, and sonic journal</string>
+    <string name="cd_downloads_bell">Open offline cache and downloads</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_smart_audio">Open 2D sonic gravity field and motion settings</string>
+    <string name="cd_play_pause">Play or pause playback</string>
+    <string name="cd_previous_track">Previous track</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_sort_library">Sort library items</string>
+    <string name="cd_grid_mode">Cycle vault grid layout</string>
+    <string name="cd_dock_home">Home feed</string>
+    <string name="cd_dock_deck">3D deck and playlists</string>
+    <string name="cd_dock_add">Quick add playlist or import audio</string>
+    <string name="cd_dock_dsp">Signal chain DSP rack</string>
+    <string name="cd_dock_search">Search vault and online music</string>
+    <string name="cd_dock_layers">Switch to Home or Deck</string>
+    <string name="cd_dock_queue">Multi-queue manager</string>
+    <string name="cd_dock_vinyl">Open full screen player</string>
+    <string name="section_blast_today">BLAST TODAY</string>
+    <string name="section_playlist_of_day">PLAYLIST OF THE DAY</string>
+    <string name="tab_albums">Albums</string>
+    <string name="tab_playlists">Playlists</string>
+    <string name="hint_search">Search...</string>
+</resources>
